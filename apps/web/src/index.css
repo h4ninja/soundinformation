@@ -1,0 +1,163 @@
+:root {
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  color: #1e242b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.page {
+  width: 100%;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  letter-spacing: 0.02em;
+}
+
+.heroActions {
+  display: flex;
+  gap: 10px;
+}
+
+.iconButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.error {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: transparent;
+  color: #8a1f1f;
+}
+
+.grid {
+  display: inline-grid;
+  grid-template-columns: max-content max-content max-content;
+  gap: 16px;
+}
+
+.card {
+  background: transparent;
+  border: none;
+  border-radius: 14px;
+  padding: 0;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input,
+select,
+textarea,
+button {
+  border-radius: 10px;
+  border: none;
+  padding: 9px 10px;
+  font: inherit;
+  background: transparent;
+}
+
+button {
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal {
+  width: min(560px, 100%);
+  background: transparent;
+  border: none;
+  border-radius: 14px;
+  padding: 16px;
+  position: relative;
+}
+
+.modal h3 {
+  margin: 0 0 14px;
+}
+
+.closeButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+li {
+  padding: 0;
+  background: transparent;
+  border-radius: 8px;
+}
+
+.listButton {
+  width: auto;
+  text-align: left;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.listButton.active {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
